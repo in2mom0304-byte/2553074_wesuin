@@ -151,6 +151,8 @@ MonoBehaviour:
   - {fileID: 21300000, guid: a7467b59809c7e043aae9c171db81c2b, type: 3}
   flyFrames:
   - {fileID: 21300000, guid: 16525dab3f2609f48bc5a761b2588f74, type: 3}
+  - {fileID: 21300000, guid: 11f7bcc8251dcb649a125848d8c5d62c, type: 3}
+  - {fileID: 21300000, guid: abd94c8b696d5fd4ea21bd25d3888033, type: 3}
   attack1Frames:
   - {fileID: 21300000, guid: 16adabf803243ce4e8446cf496786e32, type: 3}
   - {fileID: 21300000, guid: 48adcdbde36f7ae4eab65a7a9630cf43, type: 3}
@@ -162,6 +164,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: f37717164d1186c43990a5e3700d6678, type: 3}
   deathFrames:
   - {fileID: 21300000, guid: 2c534a9641cffc948b7f36d55d0dd729, type: 3}
+  - {fileID: 21300000, guid: 88e14b07a2bd1f64b94e2dab2800ded1, type: 3}
   projectileFrames:
   - {fileID: 21300000, guid: c019f4cb862084842b4bc8e44945d21e, type: 3}
   projectileTarget: {fileID: 0}
